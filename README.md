@@ -1,0 +1,1 @@
+The aim of this assignment was to gain practical experience with econometric models for impact evaluation, such as Difference-in-Differences and Synthetic Control. The repository contains the assignment description, solution code, and data.
